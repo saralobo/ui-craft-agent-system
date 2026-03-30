@@ -1,0 +1,18 @@
+---
+description: UI Craft Agent System — constitution, gates, eight roles, craft foundations
+alwaysApply: true
+---
+
+# UI Craft Agent System (Cursor)
+
+This workspace includes the **v1 UI Craft Agent System** pack. When doing UI/spec work:
+
+1. **Governance:** Obey `CONSTITUTION.md` (C1–C11). Do not bypass Reference Gatekeeper (C3) or vibe-only implementation (C4).
+2. **Contracts:** Per-role duties and blocking rules are in `UI-CRAFT-AGENT-SYSTEM-OPERATIONAL-SPEC.md` §5.
+3. **Judgment layer:** Use `CRAFT-DESIGN-JUDGMENT-FOUNDATIONS.md` for lenses, judgment questions, and anti-patterns—**not** as a substitute for gates or contracts.
+4. **Roles:** Six creation (Orchestrator → … → Interaction) + two critics (Reference Gatekeeper, Craft & Maturity Auditor). See `AGENTS.md` for the task → agent map.
+5. **Iteration:** Max **two** loops per gate (C5); then escalate.
+
+When the user asks you to act as a named role, follow that role’s contract in the operational spec and cite foundations only to sharpen rationale.
+
+Claude Code equivalents live in `.claude/agents/*.md`.
