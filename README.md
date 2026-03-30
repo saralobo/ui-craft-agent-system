@@ -33,6 +33,14 @@ Spec-driven **UI craft** agent pack for **Claude Code** and **Cursor**: eight ro
 
 ## Publish to GitHub
 
+If you cloned this folder **before** `git init` was run locally, initialize and commit with **your** Git identity:
+
+```bash
+git config user.name "Your Name"
+git config user.email "you@example.com"
+git commit --amend --reset-author --no-edit   # only if the first commit used a placeholder author
+```
+
 From this directory (after [GitHub CLI](https://cli.github.com/) `gh auth login`):
 
 ```bash
