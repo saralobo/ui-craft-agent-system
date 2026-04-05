@@ -48,7 +48,7 @@ cd /path/to/UI
 git init
 git add .
 git commit -m "Initial commit: UI Craft Agent System pack for Claude Code and Cursor"
-gh repo create ui-craft-agent-system --public --source=. --remote=origin --push
+gh repo create agents-ui-craft --public --source=. --remote=origin --push
 ```
 
 Or create an empty repo in the GitHub UI, then:
@@ -68,7 +68,7 @@ Replace `YOUR_USER/YOUR_REPO` with your account and repository name.
 
 Recommended patterns:
 
-- **Submodule:** add this repo under `vendor/ui-craft-agent-system` (or similar) and symlink `vendor/ui-craft-agent-system/.claude/agents` → your project root `.claude/agents`, **or** copy the agents and docs you need.
+- **Submodule:** add this repo under `vendor/agents-ui-craft` (or similar) and symlink `vendor/agents-ui-craft/.claude/agents` → your project root `.claude/agents`, **or** copy the agents and docs you need.
 - **Copy-once:** copy `CONSTITUTION.md`, `CRAFT-DESIGN-JUDGMENT-FOUNDATIONS.md`, operational spec, and `.claude/agents/` into the app repo; track changes with your team.
 
 Critics (`reference-gatekeeper`, `craft-maturity-auditor`) are configured **readonly** (no Write/Edit) where Claude Code supports `disallowedTools`.

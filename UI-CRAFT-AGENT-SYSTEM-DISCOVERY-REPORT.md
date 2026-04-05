@@ -52,7 +52,7 @@ A **GitHub-centered, spec-driven** workflow using a **main orchestrator** plus *
 
 - **Workspace** `/Users/saralo/SARA/AGENTS/UI` was **empty** at discovery time (no project-local rules, specs, or agents there).
 - **Reusable patterns** live mainly in user skills:
-  - **`~/.cursor/skills/`:** `ai-execution-contract` (structured intake), `design-bible` (UI guardrails → [design-bible](https://github.com/saralobo/design-bible)), `microinteractions`, Figma MCP skills.
+  - **`~/.cursor/skills/`:** `ai-execution-contract` (structured intake), `design-bible` (UI guardrails → [rules-design-bible](https://github.com/saralobo/rules-design-bible)), `microinteractions`, Figma MCP skills.
   - **`~/.agents/skills/`:** Stitch stack (`stitch-design`, `stitch-loop` baton, `design-md`, `enhance-prompt`), plus `react-components` / architecture checklist for **code** gates.
   - **Cursor Team Kit** (cached): engineering workflows (CI, smoke tests)—useful as **templates for “verify build”**, not for **visual craft**.
 
